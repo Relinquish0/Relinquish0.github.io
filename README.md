@@ -1,43 +1,60 @@
-# Chirpy Starter
+# Jinjun Zeng 的个人主页
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
-[![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+- 线上地址：https://relinquish0.github.io/
+- GitHub 仓库：https://github.com/Relinquish0/Relinquish0.github.io
+- 唯一源码维护目录：`E:\homepage`
+- 技术栈：Jekyll、Chirpy 7.5、GitHub Pages。
 
-When installing the [**Chirpy**][chirpy] theme through [RubyGems.org][gem], Jekyll can only read files in the folders
-`_data`, `_layouts`, `_includes`, `_sass` and `assets`, as well as a small part of options of the `_config.yml` file
-from the theme's gem. If you have ever installed this theme gem, you can use the command
-`bundle info --path jekyll-theme-chirpy` to locate these files.
+2026-12-01 从 `zengjj@10.26.13.21:/curie-home/zengjj/Relinquish0.github.io` 迁移，包含完整 Git 历史。今后在本目录修改、检查、提交和发布。服务器副本仅在本地提交成功推送后移除。
 
-The Jekyll team claims that this is to leave the ball in the user’s court, but this also results in users not being
-able to enjoy the out-of-the-box experience when using feature-rich themes.
+## 常用文件
 
-To fully use all the features of **Chirpy**, you need to copy the other critical files from the theme's gem to your
-Jekyll site. The following is a list of targets:
+| 内容 | 文件 |
+| --- | --- |
+| 首页、教育背景、论文 | `index.md` |
+| 样式及手机布局 | `assets/css/jekyll-theme-chirpy.scss` |
+| 论文图片 | `assets/img/publications/` |
+| 图片来源 | `docs/publication-images.md` |
+| 网站配置 | `_config.yml` |
+| 中英文切换 | `assets/js/lang-switch.js` |
+| 自动构建及发布 | `.github/workflows/pages-deploy.yml` |
 
-```shell
-.
-├── _config.yml
-├── _plugins
-├── _tabs
-└── index.html
+论文按时间倒序排列，电脑端左图右文，手机端上图下文。描述保留 `data-i18n-en` 和 `data-i18n-zh` 两个版本。
+
+## 本地预览
+
+Chirpy 7.5 需要 Ruby 3.x；推荐与线上一致的 Ruby 3.4。Windows 构建还需要 RubyInstaller DevKit。系统中的 Ruby 4 不兼容当前主题。
+
+```powershell
+Set-Location E:\homepage
+bundle install
+bundle exec jekyll serve --host 127.0.0.1 --force_polling
 ```
 
-To save you time, and also in case you lose some files while copying, we extract those files/configurations of the
-latest version of the **Chirpy** theme and the [CD][CD] workflow to here, so that you can start writing in minutes.
+访问 http://127.0.0.1:4000/ 。依赖与缓存均不提交到 Git。
 
-## Usage
+如无法连接 `rubygems.org`，可对当前目录设置官方索引域名：
 
-Check out the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
+```powershell
+bundle config set --local mirror.https://rubygems.org https://index.rubygems.org
+```
 
-## Contributing
+## 检查与发布
 
-This repository is automatically updated with new releases from the theme repository. If you encounter any issues or want to contribute to its improvement, please visit the [theme repository][chirpy] to provide feedback.
+```powershell
+$env:JEKYLL_ENV = 'production'
+bundle exec jekyll build
+bundle exec htmlproofer _site --disable-external
+git diff --check
+git add index.md assets/css/jekyll-theme-chirpy.scss assets/img/publications
+git commit -m "Update publications"
+git push origin main
+```
 
-## License
+推送到 `main` 后，GitHub Actions 自动构建、检查并发布到 GitHub Pages。发布成功后检查线上首页。
 
-This work is published under [MIT][mit] License.
+GitHub 登录保存在本机凭据管理器中，不随源码保存；若登录失效，运行 `git credential-manager github login --username Relinquish0 --browser` 重新授权。
 
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+## 版权
+
+主题代码沿用 MIT 许可证（见 `LICENSE`）；论文插图的来源见 `docs/publication-images.md`。

@@ -23,5 +23,7 @@ package-lock.json
 !.vscode/tasks.json
 
 # Misc
+tmp/
+.runtime/
 _sass/vendors
 assets/js/dist

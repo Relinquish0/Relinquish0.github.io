@@ -107,46 +107,57 @@ title: Home
   </div>
 </section>
 
-<section class="education-card publication-card">
+<section class="education-card publication-card" id="publications" aria-labelledby="publications-title">
   <div class="education-card__header">
     <div class="education-card__title">
       <i class="fa-solid fa-book-open"></i>
-      <span data-i18n-en="Publication" data-i18n-zh="论文发表">Publication</span>
+      <span id="publications-title" data-i18n-en="Publications" data-i18n-zh="论文发表">Publications</span>
     </div>
   </div>
 
-  <div class="education-timeline publication-timeline">
-    <article class="education-item publication-item">
-      <div class="education-item__marker">
-        <span class="education-item__icon">
-          <i class="fa-regular fa-file-lines"></i>
-        </span>
-      </div>
-
-      <div class="education-item__content">
-        <div class="education-item__top">
-          <h3 class="publication-item__title">
-            <a href="https://iopscience.iop.org/article/10.1088/1367-2630/ae0821" target="_blank" rel="noopener noreferrer">
-              Towards a human-like observer: applying deep learning in an extended Wigner&apos;s friend experiment
-            </a>
-          </h3>
-          <p class="education-item__dates">
-            <i class="fa-regular fa-calendar"></i>
-            <span>2025</span>
-          </p>
+  <div class="publication-list">
+    <article class="publication-item" aria-labelledby="multigpu-title">
+      <figure class="publication-item__figure">
+        <a href="{{ '/assets/img/publications/multigpu-tdvp.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ '/assets/img/publications/multigpu-tdvp.png' | relative_url }}" alt="Graphical overview of scalable, accurate and efficient multiset tensor network quantum dynamics distributed across four GPUs" width="988" height="849" loading="lazy">
+        </a>
+      </figure>
+      <div class="publication-item__content">
+        <p class="publication-item__venue"><span data-i18n-en="arXiv preprint" data-i18n-zh="arXiv 预印本">arXiv preprint</span> <span aria-hidden="true">·</span> <time datetime="2026-11-30">2026</time></p>
+        <h3 class="publication-item__title" id="multigpu-title">
+          <a href="https://arxiv.org/abs/2611.40851" target="_blank" rel="noopener noreferrer">Scalable Multi-GPU Multiset Tensor Network State for Quantum Dynamics</a>
+        </h3>
+        <p class="publication-item__authors"><strong>Jinjun Zeng</strong>, Zirui Sheng, Jianpeng Chen, Cunxi Gong, Weitang Li</p>
+        <p class="publication-item__summary" data-i18n-en="We distribute multiset tensor network quantum dynamics across GPUs to simulate large electron–vibrational systems. On a 21 × 21 Holstein lattice, eight GPUs deliver a 4.5× speedup and use 7× less peak memory per GPU, enabling quantum benchmarks of exciton transport and molecular spectra." data-i18n-zh="我们将多组态张量网络量子动力学分布到多块 GPU 上，用于模拟大规模电子–振动耦合体系。在 21 × 21 Holstein 晶格上，八块 GPU 实现了 4.5 倍加速，单卡峰值显存降至约七分之一，为激子输运和分子光谱提供全量子基准。">We distribute multiset tensor network quantum dynamics across GPUs to simulate large electron–vibrational systems. On a 21 × 21 Holstein lattice, eight GPUs deliver a 4.5× speedup and use 7× less peak memory per GPU, enabling quantum benchmarks of exciton transport and molecular spectra.</p>
+        <div class="publication-item__links">
+          <a href="https://arxiv.org/abs/2611.40851" target="_blank" rel="noopener noreferrer">arXiv:2611.40851</a>
+          <a href="https://arxiv.org/pdf/2611.40851" target="_blank" rel="noopener noreferrer">PDF</a>
         </div>
+      </div>
+    </article>
 
-        <p class="education-item__degree">New Journal of Physics 27 (10), 104502</p>
-        <p class="education-item__meta">
-          <i class="fa-regular fa-user"></i>
-          <span>Jinjun Zeng, Xiao Zhang</span>
-        </p>
-        <p class="education-item__meta publication-item__links">
-          <i class="fa-solid fa-link"></i>
+    <article class="publication-item" aria-labelledby="observer-title">
+      <figure class="publication-item__figure">
+        <a href="{{ '/assets/img/publications/wigners-friend.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ '/assets/img/publications/wigners-friend.jpg' | relative_url }}" alt="Figure 1: Alice and the AI observer Bob measure entangled qubits and report selected outcomes to a super observer in an extended Wigner's friend experiment" width="825" height="651" loading="lazy">
+        </a>
+        <figcaption data-i18n-en="Figure 1 · AI-assisted observer experiment" data-i18n-zh="图 1 · AI 辅助的观测者实验">Figure 1 · AI-assisted observer experiment</figcaption>
+      </figure>
+      <div class="publication-item__content">
+        <p class="publication-item__venue">New Journal of Physics <span aria-hidden="true">·</span> <time datetime="2025">2025</time></p>
+        <h3 class="publication-item__title" id="observer-title">
+          <a href="https://iopscience.iop.org/article/10.1088/1367-2630/ae0821" target="_blank" rel="noopener noreferrer">
+            Towards a human-like observer: applying deep learning in an extended Wigner&apos;s friend experiment
+          </a>
+        </h3>
+        <p class="publication-item__authors"><strong>Jinjun Zeng</strong>, Xiao Zhang</p>
+        <p class="publication-item__summary" data-i18n-en="We introduce a neural-network observer into an extended Wigner’s friend experiment. Simulations and three complementary metrics probe how learned cognition shapes measurement records, offering a framework for investigating observer consistency and the quantum measurement problem." data-i18n-zh="我们在扩展的维格纳朋友实验中引入神经网络观测者，结合数值模拟与三种互补指标，研究学习形成的认知如何影响测量记录，为探究观测者一致性与量子测量问题提供实验框架。">We introduce a neural-network observer into an extended Wigner’s friend experiment. Simulations and three complementary metrics probe how learned cognition shapes measurement records, offering a framework for investigating observer consistency and the quantum measurement problem.</p>
+        <p class="publication-item__citation">New Journal of Physics 27 (10), 104502</p>
+        <div class="publication-item__links">
           <a href="https://iopscience.iop.org/article/10.1088/1367-2630/ae0821" target="_blank" rel="noopener noreferrer">
             DOI: 10.1088/1367-2630/ae0821
           </a>
-        </p>
+        </div>
       </div>
     </article>
   </div>

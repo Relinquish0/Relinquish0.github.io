@@ -207,6 +207,8 @@ compress_html:
     envs: [development]
 
 exclude:
+  - AGENTS.md
+  - tmp
   - "*.gem"
   - "*.gemspec"
   - docs
