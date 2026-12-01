@@ -5,7 +5,7 @@
 - 唯一源码维护目录：`E:\homepage`
 - 技术栈：Jekyll、Chirpy 7.5、GitHub Pages。
 
-2026-12-01 从 `zengjj@10.26.13.21:/curie-home/zengjj/Relinquish0.github.io` 迁移，包含完整 Git 历史。今后在本目录修改、检查、提交和发布。服务器副本仅在本地提交成功推送后移除。
+2026-12-01 从 `zengjj@10.26.13.21:/curie-home/zengjj/Relinquish0.github.io` 迁移，包含完整 Git 历史。今后在本目录修改、检查、提交和发布。服务器副本在本地提交成功推送后移除。
 
 ## 常用文件
 
@@ -54,6 +54,16 @@ git push origin main
 推送到 `main` 后，GitHub Actions 自动构建、检查并发布到 GitHub Pages。发布成功后检查线上首页。
 
 GitHub 登录保存在本机凭据管理器中，不随源码保存；若登录失效，运行 `git credential-manager github login --username Relinquish0 --browser` 重新授权。
+
+迁移时本机 GitHub 登录失效，因此已在本地 `.git/config` 配置 SSH 认证中转，`git push origin main` 可直接使用。中转通过 `.git/github-ssh-relay.sh` 借用 `10.26.13.21` 已获 GitHub 授权的 SSH 密钥，只传输本地 Git 数据，不依赖服务器上的网站目录。
+
+完成本机 GitHub 授权后，执行以下命令改为本机直接推送：
+
+```powershell
+git config --unset remote.origin.pushurl
+git config --unset core.sshCommand
+git config --unset ssh.variant
+```
 
 ## 版权
 

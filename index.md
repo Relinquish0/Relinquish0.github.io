@@ -118,9 +118,7 @@ title: Home
   <div class="publication-list">
     <article class="publication-item" aria-labelledby="multigpu-title">
       <figure class="publication-item__figure">
-        <a href="{{ '/assets/img/publications/multigpu-tdvp.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
-          <img src="{{ '/assets/img/publications/multigpu-tdvp.png' | relative_url }}" alt="Graphical overview of scalable, accurate and efficient multiset tensor network quantum dynamics distributed across four GPUs" width="988" height="849" loading="lazy">
-        </a>
+        <a href="{{ '/assets/img/publications/multigpu-tdvp.png' | relative_url }}" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/img/publications/multigpu-tdvp.png' | relative_url }}" alt="Graphical overview of scalable, accurate and efficient multiset tensor network quantum dynamics distributed across four GPUs" width="988" height="849"></a>
       </figure>
       <div class="publication-item__content">
         <p class="publication-item__venue"><span data-i18n-en="arXiv preprint" data-i18n-zh="arXiv 预印本">arXiv preprint</span> <span aria-hidden="true">·</span> <time datetime="2026-11-30">2026</time></p>
@@ -138,9 +136,7 @@ title: Home
 
     <article class="publication-item" aria-labelledby="observer-title">
       <figure class="publication-item__figure">
-        <a href="{{ '/assets/img/publications/wigners-friend.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
-          <img src="{{ '/assets/img/publications/wigners-friend.jpg' | relative_url }}" alt="Figure 1: Alice and the AI observer Bob measure entangled qubits and report selected outcomes to a super observer in an extended Wigner's friend experiment" width="825" height="651" loading="lazy">
-        </a>
+        <a href="{{ '/assets/img/publications/wigners-friend.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/img/publications/wigners-friend.jpg' | relative_url }}" alt="Figure 1: Alice and the AI observer Bob measure entangled qubits and report selected outcomes to a super observer in an extended Wigner's friend experiment" width="825" height="651"></a>
         <figcaption data-i18n-en="Figure 1 · AI-assisted observer experiment" data-i18n-zh="图 1 · AI 辅助的观测者实验">Figure 1 · AI-assisted observer experiment</figcaption>
       </figure>
       <div class="publication-item__content">

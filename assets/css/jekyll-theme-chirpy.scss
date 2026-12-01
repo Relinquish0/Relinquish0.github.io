@@ -269,6 +269,11 @@ html[data-mode='dark'] #lang-toggle:hover {
   outline-offset: 4px;
 }
 
+// The custom homepage uses the commons bundle, without Chirpy's image loader.
+.publication-item__figure .shimmer::before {
+  display: none;
+}
+
 .publication-item__figure img {
   display: block;
   width: 100%;
