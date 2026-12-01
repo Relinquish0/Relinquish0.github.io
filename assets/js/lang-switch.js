@@ -1,51 +1,13 @@
-(function () {
-  const STORAGE_KEY = 'preferred-lang';
-  const DEFAULT_LANG = 'en';
-
-  function setText(lang) {
-    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-
-    document.querySelectorAll('[data-i18n-en]').forEach((element) => {
-      const text = lang === 'zh' ? element.dataset.i18nZh : element.dataset.i18nEn;
-      if (text) {
-        element.textContent = text;
-      }
-    });
-
-    const toggle = document.getElementById('lang-toggle');
-
-    if (!toggle) {
-      return;
-    }
-
-    const nextLabel = lang === 'zh' ? 'EN' : '中';
-    const nextTitle = lang === 'zh' ? 'Switch to English' : 'Switch to Chinese';
-
-    toggle.setAttribute('title', nextTitle);
-    toggle.setAttribute('aria-label', nextTitle);
-    toggle.dataset.lang = nextLabel;
-  }
-
-  function init() {
-    const toggle = document.getElementById('lang-toggle');
-    let currentLang = window.localStorage.getItem(STORAGE_KEY) || DEFAULT_LANG;
-
-    setText(currentLang);
-
-    if (!toggle) {
-      return;
-    }
-
-    toggle.addEventListener('click', function () {
-      currentLang = currentLang === 'zh' ? 'en' : 'zh';
-      window.localStorage.setItem(STORAGE_KEY, currentLang);
-      setText(currentLang);
-    });
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init, { once: true });
-  } else {
-    init();
-  }
+(function(){
+'use strict';
+var current='en';try{current=localStorage.getItem('preferred-lang')==='zh'?'zh':'en';}catch(e){}
+function apply(){
+ document.documentElement.lang=current==='zh'?'zh-CN':'en';
+ document.querySelectorAll('[data-i18n-en]').forEach(function(el){var value=current==='zh'?el.dataset.i18nZh:el.dataset.i18nEn;if(value)el.textContent=value;});
+ var button=document.getElementById('lang-toggle');var label=current==='zh'?'Switch to English':'切换为中文';
+ button.querySelector('.lang-label').textContent=current==='zh'?'EN':'中';button.title=label;button.setAttribute('aria-label',label);
+ document.dispatchEvent(new CustomEvent('site:language',{detail:{lang:current}}));
+}
+document.getElementById('lang-toggle').addEventListener('click',function(){current=current==='zh'?'en':'zh';try{localStorage.setItem('preferred-lang',current);}catch(e){}apply();});
+apply();
 })();

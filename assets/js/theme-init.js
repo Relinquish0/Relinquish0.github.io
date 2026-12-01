@@ -1,0 +1,1 @@
+(function(){var mode;try{mode=localStorage.getItem('mode');}catch(e){}if(mode!=='light'&&mode!=='dark')mode=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.mode=mode;})();

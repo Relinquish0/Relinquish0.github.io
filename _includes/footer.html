@@ -1,20 +1,4 @@
-<!-- The Footer -->
-
-<footer
-  aria-label="Site Info"
-  class="
-    d-flex flex-column justify-content-center text-muted
-    flex-lg-row justify-content-lg-between align-items-lg-center pb-lg-3
-  "
->
-  <p>
-    {{- '©' }}
-    <time>{{ 'now' | date: '%Y' }}</time>
-    <a href="{{ site.social.links[0] }}">
-      <span data-i18n-en="Jinjun Zeng" data-i18n-zh="曾锦均">Jinjun Zeng</span>
-    </a>.
-    <span data-i18n-en="Some rights reserved." data-i18n-zh="保留部分权利。">Some rights reserved.</span>
-  </p>
-</footer>
-
-<script src="{{ '/assets/js/lang-switch.js' | relative_url }}"></script>
+<footer class="site-footer"><div class="site-footer__inner">
+<div class="footer-signature"><span class="footer-monogram" aria-hidden="true">JZ.</span><p>© <time>{{ 'now' | date: '%Y' }}</time> <span data-i18n-en="Jinjun Zeng" data-i18n-zh="曾锦均">Jinjun Zeng</span><span class="footer-rights" data-i18n-en="Some rights reserved." data-i18n-zh="保留部分权利。">Some rights reserved.</span></p></div>
+<div class="footer-links"><a href="https://github.com/{{ site.github.username }}" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>GitHub</a><a href="mailto:{{ site.social.email }}"><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg><span data-i18n-en="Email" data-i18n-zh="邮箱">Email</span></a><a href="{{ '/feed.xml' | relative_url }}"><svg class="icon" aria-hidden="true"><use href="#icon-rss"></use></svg>RSS</a></div>
+</div></footer>

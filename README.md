@@ -3,7 +3,7 @@
 - 线上地址：https://relinquish0.github.io/
 - GitHub 仓库：https://github.com/Relinquish0/Relinquish0.github.io
 - 唯一源码维护目录：`E:\homepage`
-- 技术栈：Jekyll、Chirpy 7.5、GitHub Pages。
+- 技术栈：Jekyll、Chirpy 7.5 构建依赖、自定义页面布局、GitHub Pages。
 
 2026-12-01 从 `zengjj@10.26.13.21:/curie-home/zengjj/Relinquish0.github.io` 迁移，包含完整 Git 历史。今后在本目录修改、检查、提交和发布。服务器副本在本地提交成功推送后移除。
 
@@ -17,6 +17,10 @@
 | 图片来源 | `docs/publication-images.md` |
 | 网站配置 | `_config.yml` |
 | 中英文切换 | `assets/js/lang-switch.js` |
+| 全站页面骨架 | `_layouts/default.html` |
+| 顶部导航、页脚 | `_includes/topbar.html`、`_includes/footer.html` |
+| 深浅色、手机导航 | `assets/js/site.js`、`assets/js/theme-init.js` |
+| 网站图标 | `favicon.ico`、`assets/img/favicons/` |
 | 自动构建及发布 | `.github/workflows/pages-deploy.yml` |
 
 论文按时间倒序排列，电脑端左图右文，手机端上图下文。描述保留 `data-i18n-en` 和 `data-i18n-zh` 两个版本。
@@ -55,15 +59,13 @@ git push origin main
 
 GitHub 登录保存在本机凭据管理器中，不随源码保存；若登录失效，运行 `git credential-manager github login --username Relinquish0 --browser` 重新授权。
 
-迁移时本机 GitHub 登录失效，因此已在本地 `.git/config` 配置 SSH 认证中转，`git push origin main` 可直接使用。中转通过 `.git/github-ssh-relay.sh` 借用 `10.26.13.21` 已获 GitHub 授权的 SSH 密钥，只传输本地 Git 数据，不依赖服务器上的网站目录。
+本机已完成 Relinquish0 账号授权，使用 Windows 凭据管理器保存 GitHub 凭据。`git push origin main` 从本机通过 HTTPS 直连 GitHub，不再依赖服务器中转。服务器上的旧网站目录已在推送和部署成功后删除。
 
-完成本机 GitHub 授权后，执行以下命令改为本机直接推送：
+## 视觉维护
 
-```powershell
-git config --unset remote.origin.pushurl
-git config --unset core.sshCommand
-git config --unset ssh.variant
-```
+全站采用用户指定的七色：深蓝 `#14365F`、绿 `#76A287`、奶油白 `#F8F2EC`、浅蓝 `#BFD9E5`、红 `#D64F38`、浅紫 `#E1D9E8`、紫 `#BDAACC`。颜色变量集中在样式文件开头，深色模式有对应的表面色和文字色。
+
+页面布局和交互由本仓库维护，不再依赖主题侧栏。字体 DM Sans 和 DM Serif Display 位于 `assets/fonts/`，附有 OFL 许可证，不依赖外部字体 CDN。网站图标源图由用户提供，`favicon-source.jpg` 保存原图，其他文件为浏览器和移动设备所需尺寸。
 
 ## 版权
 

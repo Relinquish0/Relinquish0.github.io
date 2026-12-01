@@ -4,117 +4,42 @@ permalink: /
 title: Home
 ---
 
-# <span data-i18n-en="👋 About Me" data-i18n-zh="👋 关于我">👋 About Me</span>
-
-<section class="about-intro">
-  <p class="about-intro__lead">
-    <span
-      data-i18n-en="I am a Ph.D. student in Physics at The Chinese University of Hong Kong, Shenzhen, working under the supervision of"
-      data-i18n-zh="我现为香港中文大学（深圳）物理学博士研究生，师从 "
-    >I am a Ph.D. student in Physics at The Chinese University of Hong Kong, Shenzhen, working under the supervision of </span>
-    <a
-      href="https://weitangligroup.com/"
-      target="_blank"
-      rel="noopener noreferrer"
-      data-i18n-en="Prof. Weitang Li"
-      data-i18n-zh="李维唐教授"
-    >Prof. Weitang Li</a>
-    <span
-      data-i18n-en=". My research focuses on tensor network methods and quantum dynamics, with an emphasis on developing accurate and efficient computational approaches to investigate complex quantum many-body systems and related physical phenomena."
-      data-i18n-zh="。我的研究主要聚焦于张量网络方法和量子动力学，重点在于发展并应用准确且高效的计算方法，以研究复杂的量子多体系统及相关物理现象。。"
-    >. My research focuses on tensor network methods and quantum dynamics, with a particular interest in developing and applying accurate, efficient computational approaches to the study of complex physical systems. More broadly, I am interested in leveraging advanced numerical and theoretical tools to gain deeper insight into challenging problems in quantum many-body systems and related physical phenomena.</span>
-  </p>
+<section class="hero" aria-labelledby="profile-title">
+  <div class="hero__copy">
+    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-i18n-en="PH.D. STUDENT IN PHYSICS" data-i18n-zh="物理学博士研究生">PH.D. STUDENT IN PHYSICS</span></p>
+    <h1 id="profile-title" data-i18n-en="Jinjun Zeng" data-i18n-zh="曾锦均">Jinjun Zeng</h1>
+    <p class="hero__research"><span data-i18n-en="Tensor networks &" data-i18n-zh="张量网络与">Tensor networks &</span><br><em data-i18n-en="quantum dynamics." data-i18n-zh="量子动力学。">quantum dynamics.</em></p>
+    <p class="hero__bio">
+      <span data-i18n-en="I am a Ph.D. student in Physics at The Chinese University of Hong Kong, Shenzhen, working under the supervision of " data-i18n-zh="我现为香港中文大学（深圳）物理学博士研究生，师从 ">I am a Ph.D. student in Physics at The Chinese University of Hong Kong, Shenzhen, working under the supervision of </span><a href="https://weitangligroup.com/" target="_blank" rel="noopener noreferrer" data-i18n-en="Prof. Weitang Li" data-i18n-zh="李维唐教授">Prof. Weitang Li</a><span data-i18n-en=". My research focuses on tensor network methods and quantum dynamics, with a particular interest in developing and applying accurate, efficient computational approaches to the study of complex physical systems. More broadly, I am interested in leveraging advanced numerical and theoretical tools to gain deeper insight into challenging problems in quantum many-body systems and related physical phenomena." data-i18n-zh="。我的研究主要聚焦于张量网络方法和量子动力学，致力于发展并应用准确、高效的计算方法来研究复杂物理体系。我希望借助先进的数值与理论工具，深入理解量子多体体系及相关物理现象中的挑战。">. My research focuses on tensor network methods and quantum dynamics, with a particular interest in developing and applying accurate, efficient computational approaches to the study of complex physical systems. More broadly, I am interested in leveraging advanced numerical and theoretical tools to gain deeper insight into challenging problems in quantum many-body systems and related physical phenomena.</span>
+    </p>
+    <div class="hero__actions"><a class="button button--primary" href="#publications"><span data-i18n-en="View publications" data-i18n-zh="查看论文">View publications</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a><a class="button" href="mailto:{{ site.social.email }}"><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg><span data-i18n-en="Get in touch" data-i18n-zh="联系我">Get in touch</span></a></div>
+  </div>
+  <div class="hero__visual">
+    <figure class="portrait-card"><img src="{{ site.avatar | relative_url }}" width="1600" height="1600" alt="Jinjun Zeng" fetchpriority="high"><figcaption><div><span class="portrait-card__place" data-i18n-en="CUHK–Shenzhen" data-i18n-zh="香港中文大学（深圳）">CUHK–Shenzhen</span><span class="portrait-card__office" data-i18n-en="Office · TC412a" data-i18n-zh="办公室 · TC412a">Office · TC412a</span></div><svg class="icon" aria-hidden="true"><use href="#icon-location"></use></svg></figcaption></figure>
+    <span class="portrait-note" aria-hidden="true">A LITTLE ABOUT ME</span>
+  </div>
 </section>
 
-<section class="education-card">
-  <div class="education-card__header">
-    <div class="education-card__title">
-      <i class="fa-solid fa-school"></i>
-      <span data-i18n-en="Education" data-i18n-zh="教育背景">Education</span>
-    </div>
-  </div>
-
-  <div class="education-timeline">
-    <article class="education-item">
-      <div class="education-item__marker">
-        <span class="education-item__icon">
-          <i class="fa-solid fa-user-graduate"></i>
-        </span>
-      </div>
-
-      <div class="education-item__content">
-        <div class="education-item__top">
-          <h3>
-            <span
-              data-i18n-en="The Chinese University of Hong Kong, Shenzhen"
-              data-i18n-zh="香港中文大学（深圳）"
-            >The Chinese University of Hong Kong, Shenzhen</span>
-          </h3>
-          <p class="education-item__dates">
-            <i class="fa-regular fa-calendar"></i>
-            <span data-i18n-en="Sep 2025 - Present" data-i18n-zh="2025年9月 - 至今">Sep 2025 - Present</span>
-          </p>
-        </div>
-
-        <p class="education-item__degree">
-          <span data-i18n-en="Ph.D. in Physics" data-i18n-zh="物理学博士">Ph.D. in Physics</span>
-        </p>
-        <p class="education-item__meta">
-          <i class="fa-solid fa-building-columns"></i>
-          <span data-i18n-en="School of Science and Engineering" data-i18n-zh="理工学院">School of Science and Engineering</span>
-        </p>
-        <p class="education-item__meta">
-          <i class="fa-regular fa-user"></i>
-          <span data-i18n-en="Supervisor: Prof. Weitang Li" data-i18n-zh="导师：李维唐教授">Supervisor: Prof. Weitang Li</span>
-        </p>
-      </div>
+<section class="section-block" id="education" aria-labelledby="education-title">
+  <header class="section-heading"><div><p class="section-kicker" data-i18n-en="01 / BACKGROUND" data-i18n-zh="01 / 学术背景">01 / BACKGROUND</p><h2 id="education-title" data-i18n-en="Education" data-i18n-zh="教育经历">Education</h2></div><span class="section-count" aria-hidden="true">02</span></header>
+  <div class="education-grid">
+    <article class="education-entry">
+      <div class="education-entry__top"><span class="education-entry__level" data-i18n-en="DOCTORAL" data-i18n-zh="博士">DOCTORAL</span><time datetime="2025-09" data-i18n-en="Sep 2025 – Present" data-i18n-zh="2025年9月 – 至今">Sep 2025 – Present</time></div>
+      <h3 data-i18n-en="The Chinese University of Hong Kong, Shenzhen" data-i18n-zh="香港中文大学（深圳）">The Chinese University of Hong Kong, Shenzhen</h3>
+      <p class="education-entry__degree" data-i18n-en="Ph.D. in Physics" data-i18n-zh="物理学博士">Ph.D. in Physics</p>
+      <div class="education-entry__details"><p class="education-entry__meta" data-i18n-en="School of Science and Engineering" data-i18n-zh="理工学院">School of Science and Engineering</p><p class="education-entry__meta" data-i18n-en="Supervisor: Prof. Weitang Li" data-i18n-zh="导师：李维唐教授">Supervisor: Prof. Weitang Li</p></div>
     </article>
-
-    <article class="education-item">
-      <div class="education-item__marker">
-        <span class="education-item__icon">
-          <i class="fa-solid fa-graduation-cap"></i>
-        </span>
-      </div>
-
-      <div class="education-item__content">
-        <div class="education-item__top">
-          <h3>
-            <span data-i18n-en="Sun Yat-sen University" data-i18n-zh="中山大学">Sun Yat-sen University</span>
-          </h3>
-          <p class="education-item__dates">
-            <i class="fa-regular fa-calendar"></i>
-            <span data-i18n-en="Sep 2021 - Jun 2025" data-i18n-zh="2021年9月 - 2025年6月">Sep 2021 - Jun 2025</span>
-          </p>
-        </div>
-
-        <p class="education-item__degree">
-          <span
-            data-i18n-en="B.Sc in Opto-electro Information Science and Engineering"
-            data-i18n-zh="光电信息科学与工程学士"
-          >B.Sc in Opto-electro Information Science and Engineering</span>
-        </p>
-        <p class="education-item__meta">
-          <i class="fa-solid fa-building-columns"></i>
-          <span data-i18n-en="School of Physics" data-i18n-zh="物理学院">School of Physics</span>
-        <p class="education-item__meta">
-          <i class="fa-regular fa-user"></i>
-          <span data-i18n-en="Supervisor: Prof. Xiao Zhang" data-i18n-zh="导师：张笑教授">Supervisor: Prof. Xiao Zhang</span>
-        </p>
-        </p>
-      </div>
+    <article class="education-entry">
+      <div class="education-entry__top"><span class="education-entry__level" data-i18n-en="UNDERGRADUATE" data-i18n-zh="本科">UNDERGRADUATE</span><time datetime="2021-09" data-i18n-en="Sep 2021 – Jun 2025" data-i18n-zh="2021年9月 – 2025年6月">Sep 2021 – Jun 2025</time></div>
+      <h3 data-i18n-en="Sun Yat-sen University" data-i18n-zh="中山大学">Sun Yat-sen University</h3>
+      <p class="education-entry__degree" data-i18n-en="B.Sc in Opto-electro Information Science and Engineering" data-i18n-zh="光电信息科学与工程学士">B.Sc in Opto-electro Information Science and Engineering</p>
+      <div class="education-entry__details"><p class="education-entry__meta" data-i18n-en="School of Physics" data-i18n-zh="物理学院">School of Physics</p><p class="education-entry__meta" data-i18n-en="Supervisor: Prof. Xiao Zhang" data-i18n-zh="导师：张笑教授">Supervisor: Prof. Xiao Zhang</p></div>
     </article>
   </div>
 </section>
 
-<section class="education-card publication-card" id="publications" aria-labelledby="publications-title">
-  <div class="education-card__header">
-    <div class="education-card__title">
-      <i class="fa-solid fa-book-open"></i>
-      <span id="publications-title" data-i18n-en="Publications" data-i18n-zh="论文发表">Publications</span>
-    </div>
-  </div>
-
+<section class="section-block" id="publications" aria-labelledby="publications-title">
+  <header class="section-heading"><div><p class="section-kicker" data-i18n-en="02 / RESEARCH" data-i18n-zh="02 / 研究成果">02 / RESEARCH</p><h2 id="publications-title" data-i18n-en="Publications" data-i18n-zh="论文发表">Publications</h2></div><span class="section-count" aria-hidden="true">02</span></header>
   <div class="publication-list">
     <article class="publication-item" aria-labelledby="multigpu-title">
       <figure class="publication-item__figure">

@@ -1,110 +1,22 @@
+<nav class="blog-jumpnav" aria-label="Blog sections">
+<a href="#tensor-network"><span data-i18n-en="Tensor Network" data-i18n-zh="张量网络">Tensor Network</span><span>{{ site.data.blog_links.size }}</span></a>
+<a href="#presentations"><span>PPT</span><span>{{ site.data.ppt_links.size }}</span></a>
+<a href="#ai-seminar"><span data-i18n-en="AI Application Seminar" data-i18n-zh="AI 应用研讨">AI Application Seminar</span><span>{{ site.data.ai_application_seminar_links.size }}</span></a>
+</nav>
 <section class="blog-library">
-  <section class="blog-library__section">
-    <div class="blog-library__header">
-      <h1 class="blog-library__section-title" data-i18n-en="Tensor Network" data-i18n-zh="张量网络">Tensor Network</h1>
-      <p data-i18n-en="Personal views only." data-i18n-zh="仅代表个人观点。">Personal views only.</p>
-    </div>
-
-    <div class="blog-library__list">
-      {% for item in site.data.blog_links %}
-        <article class="blog-entry">
-          <div class="blog-entry__top">
-            <h2>
-              <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
-                {{ item.title }}
-              </a>
-            </h2>
-            <a
-              class="blog-entry__button"
-              href="{{ item.url }}"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-i18n-en="Open"
-              data-i18n-zh="打开"
-            >
-              Open
-            </a>
-          </div>
-
-          {% if item.summary and item.summary != '' %}
-            <p class="blog-entry__summary">{{ item.summary }}</p>
-          {% endif %}
-
-          <p class="blog-entry__url">{{ item.url }}</p>
-        </article>
-      {% endfor %}
-    </div>
-  </section>
-
-  <section class="blog-library__section">
-    <div class="blog-library__header">
-      <h1 class="blog-library__section-title" data-i18n-en="PPT" data-i18n-zh="PPT">PPT</h1>
-    </div>
-
-    <div class="blog-library__list">
-      {% for item in site.data.ppt_links %}
-        <article class="blog-entry">
-          <div class="blog-entry__top">
-            <h2>
-              <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
-                {{ item.title }}
-              </a>
-            </h2>
-            <a
-              class="blog-entry__button"
-              href="{{ item.url }}"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-i18n-en="Open"
-              data-i18n-zh="打开"
-            >
-              Open
-            </a>
-          </div>
-
-          {% if item.summary and item.summary != '' %}
-            <p class="blog-entry__summary">{{ item.summary }}</p>
-          {% endif %}
-
-          <p class="blog-entry__url">{{ item.url }}</p>
-        </article>
-      {% endfor %}
-    </div>
-  </section>
-
-  <section class="blog-library__section">
-    <div class="blog-library__header">
-      <h1 class="blog-library__section-title" data-i18n-en="AI Application Seminar" data-i18n-zh="AI 应用研讨">AI Application Seminar</h1>
-    </div>
-
-    <div class="blog-library__list">
-      {% for item in site.data.ai_application_seminar_links %}
-        <article class="blog-entry">
-          <div class="blog-entry__top">
-            <h2>
-              <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
-                {{ item.title }}
-              </a>
-            </h2>
-            <a
-              class="blog-entry__button"
-              href="{{ item.url }}"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-i18n-en="Open"
-              data-i18n-zh="打开"
-            >
-              Open
-            </a>
-          </div>
-
-          {% if item.summary and item.summary != '' %}
-            <p class="blog-entry__summary">{{ item.summary }}</p>
-          {% endif %}
-
-          <p class="blog-entry__url">{{ item.url }}</p>
-        </article>
-      {% endfor %}
-    </div>
-  </section>
+<section class="blog-library__section" id="tensor-network">
+<header class="blog-library__header"><span class="blog-library__number" aria-hidden="true">01</span><h2 data-i18n-en="Tensor Network" data-i18n-zh="张量网络">Tensor Network</h2><p class="blog-library__disclaimer" data-i18n-en="Personal views only." data-i18n-zh="仅代表个人观点。">Personal views only.</p></header>
+<div class="notes-grid">{% for item in site.data.blog_links %}
+<a class="note-card" href="{{ item.url }}" target="_blank" rel="noopener noreferrer"><div class="note-card__top"><span data-i18n-en="RESEARCH NOTE" data-i18n-zh="研究笔记">RESEARCH NOTE</span><svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg></div><h3>{{ item.title | escape }}</h3>{% if item.summary and item.summary != '' %}<p class="note-card__summary">{{ item.summary }}</p>{% endif %}<p class="note-card__url">{{ item.url }}</p></a>
+{% endfor %}</div></section>
+<section class="blog-library__section blog-library__section--ppt" id="presentations">
+<header class="blog-library__header"><span class="blog-library__number" aria-hidden="true">02</span><h2>PPT</h2></header>
+<div class="notes-grid notes-grid--single">{% for item in site.data.ppt_links %}
+<a class="note-card" href="{{ item.url }}" target="_blank" rel="noopener noreferrer"><div class="note-card__top"><span data-i18n-en="PRESENTATION" data-i18n-zh="研究报告">PRESENTATION</span><svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg></div><h3>{{ item.title | escape }}</h3>{% if item.summary and item.summary != '' %}<p class="note-card__summary">{{ item.summary }}</p>{% endif %}<p class="note-card__url">{{ item.url }}</p></a>
+{% endfor %}</div></section>
+<section class="blog-library__section blog-library__section--ai" id="ai-seminar">
+<header class="blog-library__header"><span class="blog-library__number" aria-hidden="true">03</span><h2 data-i18n-en="AI Application Seminar" data-i18n-zh="AI 应用研讨">AI Application Seminar</h2></header>
+<div class="notes-grid notes-grid--single">{% for item in site.data.ai_application_seminar_links %}
+<a class="note-card" href="{{ item.url }}" target="_blank" rel="noopener noreferrer"><div class="note-card__top"><span data-i18n-en="SEMINAR" data-i18n-zh="研讨分享">SEMINAR</span><svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg></div><h3>{{ item.title | escape }}</h3>{% if item.summary and item.summary != '' %}<p class="note-card__summary">{{ item.summary }}</p>{% endif %}<p class="note-card__url">{{ item.url }}</p></a>
+{% endfor %}</div></section>
 </section>

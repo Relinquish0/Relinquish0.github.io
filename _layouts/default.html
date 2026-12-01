@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F8F2EC" id="theme-color">
+<title>{% if page.url != '/' %}{{ page.title | default: 'About' | escape }} · {% endif %}{{ site.title | escape }}</title>
+<meta name="description" content="{{ site.description | strip | escape }}"><meta name="author" content="{{ site.social.name | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}"><meta property="og:type" content="website"><meta property="og:title" content="{{ site.title | escape }}"><meta property="og:description" content="{{ site.description | strip | escape }}"><meta property="og:url" content="{{ page.url | absolute_url }}"><meta property="og:image" content="{{ site.avatar | absolute_url }}">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}?v=20261201"><link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicons/favicon-32x32.png' | relative_url }}?v=20261201"><link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/img/favicons/favicon-16x16.png' | relative_url }}?v=20261201"><link rel="apple-touch-icon" href="{{ '/assets/img/favicons/apple-touch-icon.png' | relative_url }}"><link rel="manifest" href="{{ '/assets/img/favicons/site.webmanifest' | relative_url }}">
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+<link rel="preload" href="{{ '/assets/fonts/dm-sans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin><link rel="preload" href="{{ '/assets/fonts/dm-serif-display-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<script src="{{ '/assets/js/theme-init.js' | relative_url }}"></script><link rel="stylesheet" href="{{ '/assets/css/jekyll-theme-chirpy.css' | relative_url }}?v={{ site.time | date: '%s' }}"><script defer src="{{ '/assets/js/lang-switch.js' | relative_url }}"></script><script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</head>
+<body{% if site.pwa.enabled %} data-worker-src="{{ '/sw.min.js' | relative_url }}"{% endif %}>
+<a class="skip-link" href="#main-content" data-i18n-en="Skip to content" data-i18n-zh="跳转到正文">Skip to content</a>
+{% include icons.html %}{% include topbar.html %}
+<main id="main-content" class="site-main" tabindex="-1">{{ content }}</main>
+{% include footer.html %}
+</body></html>

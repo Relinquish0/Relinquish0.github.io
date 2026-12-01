@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<div class="inner-page"><header class="page-heading">
+<p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-i18n-en="THE PERSONAL NOTEBOOK" data-i18n-zh="个人笔记与分享">THE PERSONAL NOTEBOOK</span></p>
+{% if page.url == '/categories/' %}
+<h1 data-i18n-en="Blog & notes." data-i18n-zh="笔记与分享。">Blog & notes.</h1><p class="page-heading__description" data-i18n-en="Tensor networks, research talks, and ideas along the way." data-i18n-zh="记录张量网络、研究报告，以及沿途的思考。">Tensor networks, research talks, and ideas along the way.</p>
+{% elsif page.url == '/about/' %}
+<h1 data-i18n-en="Around the web." data-i18n-zh="友站与研究团队。">Around the web.</h1><p class="page-heading__description" data-i18n-en="Research groups, collaborators, and friends." data-i18n-zh="研究团队、同行与朋友。">Research groups, collaborators, and friends.</p>
+{% else %}<h1>{{ page.title }}</h1>{% endif %}
+</header><div class="page-content">{{ content }}</div></div>
